@@ -493,6 +493,28 @@
         max-width:100%;
       }
     }
+    /* VR Optimizer */
+    #vr-optimizer { scroll-margin-top: 110px; }
+    #vr-optimizer .vr-intro { max-width: 760px; margin: 0 auto 20px; color: #cbd5f5; }
+    #vr-optimizer .vr-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 24px 0; }
+    #vr-optimizer .vr-mode { background: rgba(15,23,42,.92); border: 1px solid rgba(148,163,184,.5); border-radius: 24px; padding: 24px; text-align: left; }
+    #vr-optimizer .vr-status { border: 1px solid rgba(125,211,252,.5); border-radius: 18px; padding: 20px; margin: 24px 0; }
+    #vr-optimizer .vr-disabled { opacity: .65; cursor: not-allowed; box-shadow: none; transform: none; }
+    #vr-optimizer details { text-align: left; margin: 18px auto; max-width: 760px; }
+    #vr-optimizer summary { cursor: pointer; color: #bae6fd; font-weight: 600; }
+    #vr-optimizer ol { margin: 12px 0 12px 28px; }
+    #vr-optimizer .vr-note { color: #cbd5f5; font-size: .95rem; margin-top: 16px; }
+    #vr-optimizer .vr-contact { color: #bae6fd; text-decoration: underline; overflow-wrap: anywhere; }
+    @media (max-width: 1100px) {
+      .nav-links { position: absolute; top: 56px; right: 16px; left: 16px; background: rgba(15,23,42,.98); border-radius: 16px; flex-direction: column; padding: 16px; gap: 12px; border: 1px solid rgba(148,163,184,.4); display: none; }
+      .nav-links.open { display: flex; }
+      #burger { display: block; }
+      .nav-blob { display: none; }
+    }
+    @media (max-width: 768px) {
+      #vr-optimizer .vr-modes { grid-template-columns: 1fr; }
+      #vr-optimizer .glass-btn { max-width: 100%; padding-right: 20px; white-space: normal; }
+    }
   </style>
 </head>
 
@@ -512,6 +534,7 @@
       <li><a href="#materiel">Matériel</a></li>
       <li><a href="#videos">Vidéos</a></li>
       <li><a href="#guide">Guide</a></li>
+      <li><a href="#vr-optimizer">VR Optimizer</a></li>
     </ul>
   </div>
 </nav>
@@ -664,9 +687,56 @@
     <h2>Recevoir le guide gratuit</h2>
     <p>Pour recevoir le guide complet, il suffit de m’envoyer un email.<br>
       Cliquez sur le bouton ci-dessous : votre application de messagerie va s’ouvrir automatiquement.</p>
-    <a class="glass-btn" href="mailto:jeanpaul.poignand@gmail.com?subject=Demande%20de%20guide%20Sim%20Racing%20Seniors&body=Bonjour%20Jean-Paul,%0D%0A%0D%0AJe%20souhaite%20recevoir%20le%20guide%20Sim%20Racing%20Seniors.%0D%0A%0D%0APr%C3%A9nom%20:%20%0D%0AMon%20niveau%20en%20jeux%20vid%C3%A9o%20:%20d%C3%A9butant%2Finterm%C3%A9diaire%2Fconfirm%C3%A9.%0D%0A%0D%0AMerci%20!">
+    <a class="glass-btn" href="mailto:vttpolux25@gmail.com?subject=Demande%20de%20guide%20Sim%20Racing%20Seniors&body=Bonjour%20Jean-Paul,%0D%0A%0D%0AJe%20souhaite%20recevoir%20le%20guide%20Sim%20Racing%20Seniors.%0D%0A%0D%0APr%C3%A9nom%20:%20%0D%0AMon%20niveau%20en%20jeux%20vid%C3%A9o%20:%20d%C3%A9butant%2Finterm%C3%A9diaire%2Fconfirm%C3%A9.%0D%0A%0D%0AMerci%20!">
       Envoyer ma demande de guide
     </a>
+  </section>
+  <section id="vr-optimizer" class="glass-section" aria-labelledby="vr-title">
+    <h2 id="vr-title">VR Optimizer</h2>
+    <p><strong>Moins de temps dans les réglages, plus de temps en piste.</strong></p>
+    <p class="vr-intro">Un logiciel gratuit et open source pour simplifier les réglages du casque de réalité virtuelle et des simulateurs automobiles compatibles, destiné en priorité aux propriétaires d'un casque Pimax, notamment aux débutants. L'objectif : rechercher le meilleur compromis entre qualité visuelle, fluidité et stabilité.</p>
+    <div class="vr-modes">
+      <div class="vr-mode">
+        <h3>Mode Débutant</h3>
+        <p>Réglages guidés et automatisés lorsque cela est possible, pour profiter de la piste sans maîtriser tous les paramètres techniques.</p>
+      </div>
+      <div class="vr-mode">
+        <h3>Mode Expert</h3>
+        <p>Contrôle avancé des paramètres pris en charge, pour affiner les réglages en fonction de son matériel et de ses préférences.</p>
+      </div>
+    </div>
+    <div class="vr-status">
+      <p><strong>Première version publique en préparation</strong></p>
+      <p>Le logiciel est en cours de développement. Aucun installateur public n'est encore disponible. Les fonctions et compatibilités seront précisées lors de la publication.</p>
+      <!-- Après validation et ouverture du dépôt, remplacer le bouton désactivé par un lien vers https://github.com/jeanpaulpoignand-web/vr-optimizer/releases/latest et activer les liens source/Issues. -->
+      <button type="button" class="glass-btn vr-disabled" disabled>Télécharger VR Optimizer — bientôt disponible</button>
+      <p>Windows · Gratuit · Licence MIT</p>
+    </div>
+    <details open>
+      <summary>Comment télécharger et installer le logiciel ?</summary>
+      <p>Procédure prévue, à suivre uniquement après la mise à disposition de la première version publique :</p>
+      <ol>
+        <li>Cliquer sur le bouton de téléchargement de cette page.</li>
+        <li>Sur GitHub, ouvrir les fichiers de la version publiée (« Assets ») et télécharger l'installateur Windows indiqué. Ne pas télécharger « Source code ».</li>
+        <li>Suivre les instructions d'installation de la version et sauvegarder ses réglages avant toute modification.</li>
+        <li>Ouvrir VR Optimizer et choisir le mode Débutant ou Expert, selon les fonctions disponibles dans la version publiée.</li>
+      </ol>
+      <p>La procédure définitive, le nom exact du fichier et les prérequis seront confirmés avec la première version. Aucun compte GitHub ne sera nécessaire pour télécharger une version publique.</p>
+    </details>
+    <h3>Participer aux tests et donner son avis</h3>
+    <p>Vous souhaitez participer aux essais, signaler un problème ou proposer une amélioration ? Contactez-nous à <a class="vr-contact" href="mailto:vttpolux25@gmail.com?subject=VR%20Optimizer">vttpolux25@gmail.com</a>. L'onglet Issues de GitHub sera accessible après l'ouverture publique du dépôt.</p>
+    <p class="vr-note">VR Optimizer est un projet indépendant, non affilié à Pimax ni aux éditeurs des jeux. Le logiciel est fourni gratuitement, en l'état, sans garantie, sous réserve du droit applicable. Chaque utilisateur reste responsable de ses réglages et de ses sauvegardes. Copyright © 2026 Jean-Paul Poignand — Licence MIT.</p>
+    <details lang="en">
+      <summary>English — VR Optimizer and installation</summary>
+      <p>Free and open-source sim racing VR setup assistant, primarily for Pimax owners. Beginner mode aims to guide and automate settings; Expert mode aims to provide advanced control. The first public version is not yet available.</p>
+      <ol>
+        <li>When the release is available, click the download button on this page.</li>
+        <li>Download the Windows installer listed under the GitHub release assets, not the source code.</li>
+        <li>Follow the release installation instructions and back up your settings before making changes.</li>
+        <li>Launch VR Optimizer and choose Beginner or Expert mode, depending on the released features.</li>
+      </ol>
+      <p>Feedback: <a class="vr-contact" href="mailto:vttpolux25@gmail.com?subject=VR%20Optimizer">vttpolux25@gmail.com</a>. GitHub Issues will be available when the repository becomes public. Independent project, not affiliated with Pimax or game publishers. Provided as is, without warranty, subject to applicable law. MIT License.</p>
+    </details>
   </section>
 </main>
 
@@ -694,7 +764,7 @@
   const links=document.querySelectorAll('.nav-links a');
 
   if(navInner && blob){
-    const isMobile = () => window.matchMedia('(max-width: 768px)').matches;
+    const isMobile = () => window.matchMedia('(max-width: 1100px)').matches;
 
     function activateBlob(link){
       if(isMobile()) return; 
