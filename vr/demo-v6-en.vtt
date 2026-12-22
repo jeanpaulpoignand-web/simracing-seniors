@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Choose a simulator, prepare your VR setup and play from one interface.
+
+00:00:05.000 --> 00:00:12.000
+Historical Windows screenshot (0.5.30).
+The animated pointer illustrates the racing workflow.
+
+00:00:12.000 --> 00:00:20.000
+Review headset and game settings together.
+Only qualified settings may be applied.
+
+00:00:20.000 --> 00:00:24.000
+iRacing and LMU launched on an earlier 0.6.1 candidate.
+
+00:00:24.000 --> 00:00:29.000
+Internal headset write, readback and numeric rollback observed.
+The display after rollback still needed a fix.
+
+00:00:29.000 --> 00:00:36.000
+Historical catalogue: 19 entries. The private 0.6.1 beta lists 20:
+16 racing and 4 flight titles, with varying levels of support.
+
+00:00:36.000 --> 00:00:40.000
+X-Plane 12: real installation and settings file inspected.
+
+00:00:40.000 --> 00:00:44.000
+Read-only API tested in software.
+Actual candidate workflow on Windows remains unverified.
+
+00:00:44.000 --> 00:00:53.000
+PRISME, SILLAGE and VR Sim Engine help predict and compare.
+No performance improvement is claimed.
+
+00:00:53.000 --> 00:01:00.000
+0.6.1: private beta sent to the first invitees.
+0.6.2: internal candidate, not qualified on Windows.
